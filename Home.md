@@ -1,11 +1,16 @@
-Welcome to the portScan wiki!
-
 Usage: portScan.py [options]
 
 Options:
+
   -h, --help            show this help message and exit
+
   -t target.com, --target=target.com
-  -p PORT, --port=PORT
+
+  -p PORTS, --ports=PORTS
+                        Ports separated by commas.
+
   -s [timeout in seconds], --timeout=[timeout in seconds]
-  -T, --TCP 
+
+  -T, --TCP
+
   -U, --UDP
