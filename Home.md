@@ -1,16 +1,13 @@
-Usage: portScan.py [options]
+Simple port scan script in Python3. Work is still in progress.
 
-Options:
+**Usage: portScan.py [options]**
 
-  -h, --help            show this help message and exit
+Options: -h, --help show this help message and exit -t target.com, --target=target.com -p PORT, --port=PORT -s [timeout in seconds], --timeout=[timeout in seconds] -T, --TCP -U, --UDP
 
-  -t target.com, --target=target.com
+For Scapy scans using scapyScan.py script:
 
-  -p PORTS, --ports=PORTS
-                        Ports separated by commas.
+**Usage: scapyScan.py [options]**
 
-  -s [timeout in seconds], --timeout=[timeout in seconds]
+Options: -h, --help show this help message and exit -t target.com, --target=target.com -p PORTS, --ports=PORTS Ports separated by commas and no spaces. -s [timeout in seconds], --timeout=[timeout in seconds] -S (c) TCP Connect, TCP (s) Stealth, (x)XMAS, or (f) FIN scan., --scantype=(c) TCP Connect, TCP (s) Stealth, (x)XMAS, or (f) FIN scan.
 
-  -T, --TCP
-
-  -U, --UDP
+More features coming soom
